@@ -1,0 +1,1 @@
+![Collection Graph](https://cloud.githubusercontent.com/assets/1910070/12220970/9bd3826a-b755-11e5-9615-1a607a76fea1.png)
