@@ -1,3 +1,4 @@
+* [What is Venue?](https://github.com/rcos/venue/wiki)
 * [Deploying Venue](https://github.com/rcos/venue/wiki/Deploying-Venue)
      - [Step-by-step Deployment](https://github.com/rcos/venue/wiki/Deploying-Venue#step-by-step-deployment)
      - [Updating Venue](https://github.com/rcos/venue/wiki/Deploying-Venue#updating-venue)
