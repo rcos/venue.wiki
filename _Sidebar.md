@@ -5,7 +5,7 @@
      - [Creating Courses](https://github.com/rcos/venue/wiki/Instructor-How-to#creating-courses)
      - [Creating Events](https://github.com/rcos/venue/wiki/Instructor-How-to#creating-events)
      - [Verifying Students](https://github.com/rcos/venue/wiki/Instructor-How-to#verifying-students)
-     - [Viewing/Downloading Student Submissions](https://github.com/rcos/venue/wiki/Instructor-How-to#viewing-downloading-student-submissions)
+     - [Viewing/Downloading Student Submissions](https://github.com/rcos/venue/wiki/Instructor-How-to#viewingdownloading-student-submissions)
 * [Student How-to](https://github.com/rcos/venue/wiki/Student-How-to)
      - [Submitting to events via Web](https://github.com/rcos/venue/wiki/Student-How-to#submitting-to-events-via-web)
      - [Enrolling in a Course](https://github.com/rcos/venue/wiki/Student-How-to#enrolling-in-a-course)
