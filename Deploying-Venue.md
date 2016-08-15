@@ -61,3 +61,10 @@ The database is a separate container from venue (a microservice architecture). Y
 Execute `venuestart` to start the server. You can view the running container using `docker ps`.
 
 # Updating Venue
+
+*Note: If you use internal mongo this will wipe your data! Internal mongo should not be used in production.*
+
+```bash
+cd /path/to/venue/scripts
+./venueupdate
+```
