@@ -50,6 +50,10 @@ We recommend setting these environment variables in your `.bashrc`, but they can
 | LOCAL_LOGIN          | no                                          |
 | DEBUG_LOGIN          | no                                          |
 
+### Starting the database
+
+The database is a separate container from venue (a microservice architecture). You can run your own mongodb database or simply run `dbstart` to use a well-known docker container.
+
 ### Starting the Venue Server
 
 Execute `venuestart` to start the server. You can view the running container using `docker ps`.
