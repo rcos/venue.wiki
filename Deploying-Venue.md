@@ -8,7 +8,7 @@
 
 ### Clone the venue repository
 
-`git clone https://github.com/rcos/venue.git`
+`git clone -b rpi https://github.com/rcos/venue.git`
 
 We recommend adding `/path/to/venue/scripts` to your `$PATH`. We'll assume that this has been done for the remainder of the guide. If you'd prefer not to add the `scripts` directory to your path, execute the scripts using `/path/to/venue/scripts/<script name>`.
 
@@ -27,5 +27,7 @@ e.g.
 ### Pull the latest docker image for `rcos/venue`
 
 `docker pull rcos/venue:rpi`
+
+### 
 
 # Updating Venue
