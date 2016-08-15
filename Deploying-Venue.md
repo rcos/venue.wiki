@@ -50,4 +50,8 @@ We recommend setting these environment variables in your `.bashrc`, but they can
 | LOCAL_LOGIN          | no                                          |
 | DEBUG_LOGIN          | no                                          |
 
+### Starting the Venue Server
+
+Execute `venuestart` to start the server. You can view the running container using `docker ps`.
+
 # Updating Venue
