@@ -28,6 +28,26 @@ e.g.
 
 `docker pull rcos/venue:rpi`
 
-### 
+### Set appropriate environment variables
+
+We recommend setting these environment variables in your `.bashrc`, but they can be exported prior to a `venuestart` or `venueupdate` command and work perfectly fine.
+
+| Environment Variable | Example Value                               |
+|----------------------|---------------------------------------------|
+| DOMAIN               | https://venue.cs.rpi.edu                    |
+| DOMAIN_NAME          | venue.cs.rpi.edu                            |
+| VENUE_SECRET         | f10e2821bbbea527ea02200352313bc059445190    |
+| CAS_SERVER_URL       | https://cas-auth.rpi.edu/cas                |
+| CAS_VERSION          | CAS3.0                                      |
+| SCHOOL_EMAIL_SUFFIX  | @rpi.edu                                    |
+| EMAIL_SERVICE        | MOCK, SMTP, SENDGRID                        |
+| SENDGRID_KEY         | SG.f10e2821bbbea527ea02200352313bc059445190 |
+| SMTP_LOGIN           | venue                                       |
+| SERVER_EMAIL         | venue@rpi.edu                               |
+| SMTP_PASSWORD        | venuesmtppassword                           |
+| INTERNAL_MONGO       | no                                          |
+| PRODUCTION_RUN       | yes                                         |
+| LOCAL_LOGIN          | no                                          |
+| DEBUG_LOGIN          | no                                          |
 
 # Updating Venue
