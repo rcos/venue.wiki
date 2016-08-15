@@ -49,6 +49,8 @@ We recommend setting these environment variables in your `.bashrc`, but they can
 | PRODUCTION_RUN       | yes                                         |
 | LOCAL_LOGIN          | no                                          |
 | DEBUG_LOGIN          | no                                          |
+| CERTS_DIRECTORY      | /home/ubuntu/certs                          |
+| DATA_DIRECTORY       | /home/ubuntu/data                           |
 
 ### Starting the database
 
