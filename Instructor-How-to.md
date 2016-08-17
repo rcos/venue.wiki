@@ -1,6 +1,6 @@
 #Creating Courses
 
-** Navigate to the Create Course form **
+### Navigate to the Create Course form
 
 [[img/new-course.png]]
 
