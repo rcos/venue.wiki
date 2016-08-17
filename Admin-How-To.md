@@ -2,4 +2,6 @@
 
 1. Navigate to the admin panel.
 
+[[img/get-to-admin-panel]]
+
 2. Select "Make Instructor" for relevant users.
