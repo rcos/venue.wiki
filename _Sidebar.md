@@ -7,6 +7,7 @@
      - [Creating Instructors](https://github.com/rcos/venue/wiki/Admin-How-To#creating-instructors)
 * [Instructor How-to](https://github.com/rcos/venue/wiki/Instructor-How-to)
      - [Creating Courses](https://github.com/rcos/venue/wiki/Instructor-How-to#creating-courses)
+     - [Editing Courses](https://github.com/rcos/venue/wiki/Instructor-How-to#editing-courses)
      - [Creating Events](https://github.com/rcos/venue/wiki/Instructor-How-to#creating-events)
      - [Verifying Students](https://github.com/rcos/venue/wiki/Instructor-How-to#verifying-students)
      - [Viewing/Downloading Student Submissions](https://github.com/rcos/venue/wiki/Instructor-How-to#viewingdownloading-student-submissions)
