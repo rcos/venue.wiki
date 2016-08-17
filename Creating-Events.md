@@ -23,7 +23,7 @@ To select event location, search for or navigate to a location on the map then s
 
 ### Select the sections to assign, write submission instructions (e.g. "take a picture in front of the building") and hit "Create Event Assignment".
 
-[[img/create-section-assignment.png]]]
+[[img/create-section-assignment.png]]
 
 
 
