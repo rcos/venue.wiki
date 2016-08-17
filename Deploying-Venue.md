@@ -68,3 +68,8 @@ Execute `venuestart` to start the server. You can view the running container usi
 cd /path/to/venue/scripts
 ./venueupdate
 ```
+
+# Creating admin user
+```bash
+dbadmin <email to adminify>
+```
