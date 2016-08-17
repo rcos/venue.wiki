@@ -28,6 +28,5 @@
 
 [[img/edit-course-page.png]]
 
-#Creating Events
 #Verifying Students
 #Viewing/Downloading Student Submissions
