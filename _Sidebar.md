@@ -3,7 +3,7 @@
      - [Step-by-step Deployment](https://github.com/rcos/venue/wiki/Deploying-Venue#step-by-step-deployment)
      - [Updating Venue](https://github.com/rcos/venue/wiki/Deploying-Venue#updating-venue)
      - [Creating admin user](https://github.com/rcos/venue/wiki/Deploying-Venue#creating-admin-user)
-* [Admin How-to]
+* [Admin How-to](https://github.com/rcos/venue/wiki/Admin-How-To)
      - [Creating Instructors](https://github.com/rcos/venue/wiki/Admin-How-To#creating-instructors)
 * [Instructor How-to](https://github.com/rcos/venue/wiki/Instructor-How-to)
      - [Creating Courses](https://github.com/rcos/venue/wiki/Instructor-How-to#creating-courses)
