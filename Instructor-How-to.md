@@ -27,6 +27,3 @@
 ### Edit course and submit
 
 [[img/edit-course-page.png]]
-
-#Verifying Students
-#Viewing/Downloading Student Submissions
