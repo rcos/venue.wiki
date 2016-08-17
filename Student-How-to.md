@@ -28,6 +28,6 @@
 
 ### Select Enroll
 
-[[img/studentenroll.png]]
+[[img/student/enroll.png]]
 
 Some courses require verification from an instructor to enter. You will be marked as a "pending student" until the instructor approves.
