@@ -4,4 +4,6 @@
 
 [[img/get-to-admin-panel.png]]
 
-2. Select "Make Instructor" for relevant users.
+2. Select "Add as Instructor" for relevant users.
+
+[[img/add-instructor.png]]
