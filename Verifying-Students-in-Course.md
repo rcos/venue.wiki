@@ -1,4 +1,4 @@
-# Verifying Students
+# Verifying Students in Course
 
 ### Search for course
 
@@ -13,7 +13,7 @@
 
 [[img/select-section-students.png]]
 
-### Verify Students
+### Verify Students are in course
 
 [[img/verify-students.png]]
 
