@@ -28,6 +28,8 @@ e.g.
 
 `docker pull rcos/venue:rpi`
 
+Note: You can use `venuepackage` to create your own `rcos/venue` image.
+
 ### Set appropriate environment variables
 
 We recommend setting these environment variables in your `.bashrc`, but they can be exported prior to a `venuestart` or `venueupdate` command and work perfectly fine.
