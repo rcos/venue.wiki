@@ -1,6 +1,7 @@
 * [What is Venue?](https://github.com/rcos/venue/wiki)
 * [Deploying Venue](https://github.com/rcos/venue/wiki/Deploying-Venue)
      - [Step-by-step Deployment](https://github.com/rcos/venue/wiki/Deploying-Venue#step-by-step-deployment)
+     - [Deployment of Venue Platform without Docker](https://github.com/rcos/venue/wiki/Deployment-of-Venue-Platform-without-Docker)
      - [Updating Venue](https://github.com/rcos/venue/wiki/Deploying-Venue#updating-venue)
      - [Creating admin user](https://github.com/rcos/venue/wiki/Deploying-Venue#creating-admin-user)
 * [Admin How-to](https://github.com/rcos/venue/wiki/Admin-How-To)
