@@ -1,4 +1,4 @@
-Deploying the venue platform without docker is not recommended, but is supported. If issues arise due to the server environment, see the project `Dockerfile`, which specifies the supported operating system (at the time of writing, ubuntu) as well as the required packages.
+Deploying the venue platform without docker is not recommended, but is supported.
 
 ## Prerequisites 
 
