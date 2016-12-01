@@ -7,7 +7,9 @@ Deploying the venue platform without docker is not recommended, but is supported
 
 ## Configuration
 
-See [instructions for cloning and prequisites](https://github.com/rcos/venue/wiki/Deploying-Venue#dependency-installation) [setting up environment variables](https://github.com/rcos/venue/wiki/Deploying-Venue#set-appropriate-environment-variables)
+See [instructions for cloning and prequisites](https://github.com/rcos/venue/wiki/Deploying-Venue#dependency-installation) [setting up environment variables](https://github.com/rcos/venue/wiki/Deploying-Venue#set-appropriate-environment-variables).
+
+Your server nginx configuration should reverse proxy from the venue platform running on port `3000`.
 
 ## Installing Server Dependencies
 
