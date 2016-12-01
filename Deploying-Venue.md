@@ -60,7 +60,9 @@ The database is a separate container from venue (a microservice architecture). Y
 
 ### Starting the Venue Server
 
-Execute `venuestart` to start the server. You can view the running container using `docker ps`.
+Execute `venuestart` to start the container. You can view the running container using `docker ps`.
+
+Execute `venueserve` to start the server.
 
 # Updating Venue
 
