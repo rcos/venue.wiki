@@ -4,7 +4,7 @@
 
 - Install `bash`
 - Install `git`, on ubuntu this can be done with `sudo apt-get install git`
-- Install `docker`, see [installing docker on ubuntu](https://docs.docker.com/engine/installation/linux/ubuntulinux/)
+- [if using docker] Install `docker`, see [installing docker on ubuntu](https://docs.docker.com/engine/installation/linux/ubuntulinux/)
 
 ### Clone the venue repository
 
@@ -23,12 +23,6 @@ Add an environment variable to your startup shell (typically `.bashrc`) or manua
 e.g.
 
 `export CERTS_DIRECTORY=/home/ubuntu/certs`
-
-### Pull the latest docker image for `rcos/venue`
-
-`docker pull rcos/venue:rpi`
-
-Note: You can use `venuepackage` to create your own `rcos/venue` image.
 
 ### Set appropriate environment variables
 
@@ -54,6 +48,16 @@ We recommend setting these environment variables in your `.bashrc`, but they can
 | CERTS_DIRECTORY      | /home/ubuntu/certs                          |
 | DATA_DIRECTORY       | /home/ubuntu/data                           |
 
+### [If not using docker] Setup Server
+
+Follow [Deployment of Venue Platform without Docker](https://github.com/rcos/venue/wiki/Deployment-of-Venue-Platform-without-Docker) and ignore the remaining instructions.
+
+### [If using docker] Pull the latest docker image for `rcos/venue`
+
+`docker pull rcos/venue:rpi`
+
+Note: You can use `venuepackage` to create your own `rcos/venue` image.
+
 ### Starting the database
 
 The database is a separate container from venue (a microservice architecture). You can run your own mongodb database or simply run `dbstart` to use a well-known docker container.
@@ -64,7 +68,7 @@ Execute `venuestart` to start the container. You can view the running container 
 
 Execute `venueserve` to start the server.
 
-# Updating Venue
+# Updating Venue using Docker
 
 *Note: If you use internal mongo this will wipe your data! Internal mongo should not be used in production.*
 
@@ -73,7 +77,7 @@ cd /path/to/venue/scripts
 ./venueupdate
 ```
 
-# Creating admin user
+# Creating admin user using Docker
 ```bash
 dbadmin <email to adminify>
 ```
