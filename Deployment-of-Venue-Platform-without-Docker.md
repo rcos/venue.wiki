@@ -7,6 +7,7 @@ Deploying the venue platform without docker is not recommended, but is supported
 
 ## Setup
 * Make sure a mongodb server is running and is accessible at the default mongodb ports. Ensure that the mongodb ports are only exposed local to the server.
+  * If mongodb fails to start, run `sudo mkdir -p /data/db`
 * (Optional) Run `pm2` to start venue upon launch
 * (Optional) Run an nginx reverse proxy to configure HTTPS and HTTP, this is often specific to the deployment practices of the server administrator (you may have to integrate with an existing configuration)
 ** Detailed instructions for pm2 and ngix are [here](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-node-js-application-for-production-on-ubuntu-16-04)
