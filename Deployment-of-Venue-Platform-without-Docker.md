@@ -2,7 +2,7 @@ Deploying the venue platform without docker is not recommended, but is supported
 
 ## Prerequisites 
 * Install Node.js from [here](https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions)
-** (see the project `Dockerfile` for the up-to-date recommended version).
+  * (see the project `Dockerfile` for the up-to-date recommended version).
 * Install MongoDB from [here](https://docs.mongodb.com/manual/administration/install-on-linux/)
 
 ## Setup
