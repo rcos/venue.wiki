@@ -47,6 +47,7 @@ We recommend setting these environment variables in your `.bashrc`, but they can
 | DEBUG_LOGIN          | no                                          |
 | CERTS_DIRECTORY      | /home/ubuntu/certs                          |
 | DATA_DIRECTORY       | /home/ubuntu/data                           |
+| NODE_ENV             | production                                  |
 
 ### [If not using docker] Setup Server
 
