@@ -10,8 +10,8 @@ Deploying the venue platform without docker is not recommended, but is supported
   * If mongodb fails to start, run `sudo mkdir -p /data/db`
 * (Optional) Run `pm2` to start venue upon launch
 * (Optional) Run an nginx reverse proxy to configure HTTPS and HTTP, this is often specific to the deployment practices of the server administrator (you may have to integrate with an existing configuration)
-** Detailed instructions for pm2 and ngix are [here](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-node-js-application-for-production-on-ubuntu-16-04)
-** By default, Venue will run on port 9000 in production. Ngix should forward port 80 and 443 requests to http://localhost: 9000. [About using https with nginx](http://nginx.org/en/docs/http/configuring_https_servers.html)
+  * Detailed instructions for pm2 and ngix are [here](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-node-js-application-for-production-on-ubuntu-16-04)
+  * By default, Venue will run on port 9000 in production. Ngix should forward port 80 and 443 requests to http://localhost: 9000. [About using https with nginx](http://nginx.org/en/docs/http/configuring_https_servers.html)
 
 ## Configuration
 
