@@ -25,7 +25,7 @@ Your server should reverse proxy from the venue platform running on port `9000`.
 
 ## Running the venue instance
 
-* [If using pm2]: `cd dist` and `pm2 start server/app.js --name "venue" `
+* [If using pm2]: `gulp build`, `cd dist`, and `pm2 start server/app.js --name "venue" `
   * You can then kill the server using `pm2 delete`
   * To make sure that it will start automatically upon server restart, run: `pm2 startup` and follow any commands given, then run `pm2 save`
 
