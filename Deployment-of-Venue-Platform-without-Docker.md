@@ -30,6 +30,7 @@ Your server should reverse proxy from the venue platform running on port `9000`.
   * To make sure that it will start automatically upon server restart, run: `pm2 startup` and follow any commands given, then run `pm2 save`
 
 * [otherwise] Run  `gulp serve:dist` within the venue directory.
+* If you get the error `Cannot find module './undefined.js'`, make sure that the environment variables were setup properly in the [configuration](#configuration) step
 
 
 ## Creating the admin user
