@@ -1,4 +1,4 @@
-#Creating Courses
+# Creating Courses
 
 ### Navigate to the Create Course form
 
